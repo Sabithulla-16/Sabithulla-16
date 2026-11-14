@@ -242,6 +242,49 @@ AI-assisted operational workflows
 </td>
 
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+<h3><strong>09. Valtry AI</strong></h3>
+<b>Conversational AI · WhatsApp Automation · Privacy Engineering</b>
+
+A private WhatsApp AI assistant that connects messages to cloud AI models through a local application and a web-based control console.
+
+WhatsApp integration with contact approval
+
+Multi-model routing with automatic fallback
+
+Encrypted conversation memory and image understanding
+
+Real-time dashboard and runtime controls
+
+<code>Node.js</code> <code>React</code> <code>Baileys</code> <code>Groq</code>
+
+<a href="https://github.com/Sabithulla-16/Valtry-AI">↗ View repository</a>
+
+</td>
+    <td width="50%" valign="top">
+
+<h3><strong>10. DevPulse</strong></h3>
+<b>Developer Intelligence · Observability · AI Analytics</b>
+
+A local-first Visual Studio Code extension that brings system monitoring, development activity and engineering insights together in a unified dashboard.
+
+System and workspace monitoring
+
+Git activity and coding-session tracking
+
+AI usage, token and cost analytics
+
+API telemetry, testing and Pulse Insights
+
+<code>TypeScript</code> <code>VS Code</code> <code>React</code> <code>SQLite</code>
+
+<a href="https://github.com/Sabithulla-16/DevPulse">↗ View repository</a>
+
+</td>
+
+  </tr>
 </table>
 
 <div align="center">
