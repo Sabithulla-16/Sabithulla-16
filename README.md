@@ -34,31 +34,32 @@
 
 <h2><strong>01 &nbsp;/&nbsp; About Me</strong></h2>
 
-I'm an **Electronics and Communication Engineering** undergraduate at **Rajalakshmi Engineering College** building technology that bridges **intelligent software** and the **physical world**.
+I'm an **Electronics and Communication Engineering** undergraduate at **Rajalakshmi Engineering College** building technology that connects **intelligent software** with the **physical world**.
 
-```ts
-const sabithulla = {
-  role: "ECE Undergraduate & Systems Builder",
-  focus: [
-    "AI & Multi-Agent Systems",
-    "Edge ML & Computer Vision",
-    "Embedded Hardware & EDA",
-    "Offline-First Mobile & Desktop Apps",
-  ],
-  philosophy: "Curiosity -> Experimentation -> Engineering",
-  exploring: [
-    "Deterministic AI + Hardware Verification",
-    "On-Device Inference (LiteRT / TFLite)",
-    "Autonomous Drones & Robotics",
-  ],
-  openTo: [
-    "Research Collaborations",
-    "Internships",
-    "Open Source",
-    "Engineering Challenges",
-  ],
-};
-```
+I work across artificial intelligence, computer vision, embedded systems, IoT, robotics, and full-stack application development. Every project starts with a real problem, iterates through rapid prototyping and honest verification, and aims to ship something durable, private, and genuinely useful.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Core Focus</strong><br/><br/>
+      AI &amp; Multi-Agent Systems<br/>
+      Embedded Hardware &amp; EDA<br/>
+      Offline-First Applications
+    </td>
+    <td width="33%" valign="top">
+      <strong>Currently Exploring</strong><br/><br/>
+      Deterministic AI + Hardware<br/>
+      On-Device Inference (LiteRT)<br/>
+      Autonomous Drones &amp; Robotics
+    </td>
+    <td width="34%" valign="top">
+      <strong>Open To</strong><br/><br/>
+      Research Collaborations<br/>
+      Internships &amp; Open Source<br/>
+      Practical Engineering Challenges
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -94,7 +95,7 @@ const sabithulla = {
 <br/>
 
 <sub>
-  <b>AI &amp; ML:</b> LangGraph &middot; Hybrid RAG &middot; BM25 &middot; LLMs &middot; LiteRT (TFLite) &middot; Grad-CAM &middot; YOLOv8 &middot; PaddleOCR &middot; ByteTrack &middot; MediaPipe<br/>
+  <b>AI &amp; ML:</b> LangGraph &middot; Hybrid RAG &middot; BM25 &middot; LLMs &middot; LiteRT (TFLite) &middot; YOLOv8 &middot; PaddleOCR &middot; ByteTrack &middot; MediaPipe<br/>
   <b>Hardware &amp; EDA:</b> ESP32 &middot; KiCad &middot; SKiDL &middot; ngspice &middot; Arduino CLI &middot; Sensor Interfacing &middot; IoT &middot; ROS 2 &middot; Gazebo
 </sub>
 
@@ -147,20 +148,21 @@ const sabithulla = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><strong>03. LeafGuard AI</strong></h3>
-      <sub><b>Edge AI &times; Precision Agriculture</b></sub><br/><br/>
-      100% offline tomato leaf disease detection &amp; severity estimation powered by EfficientNetB0, LiteRT (TFLite), exact analytic Grad-CAM, and OpenCV — running entirely on-device in Flutter.
+      <h3><strong>03. Voxora</strong></h3>
+      <sub><b>Local-First Messaging &times; WebRTC Calling</b></sub><br/><br/>
+      A local-first, private messaging and calling app for Android and iOS pairing an Expo / React Native client with a Fastify + PostgreSQL backend, offline message queueing, and real-time WebSockets.
       <ul>
-        <li>6-view Test-Time Augmentation with 95% lab accuracy</li>
-        <li>Analytic Grad-CAM matching GradientTape (<code>Pearson r = 1.0</code>)</li>
-        <li>Shadow-normalized OpenCV lesion masking, SQLite &amp; PDF reports</li>
+        <li>Per-account SQLite history with delivery/read receipts &amp; retry queue</li>
+        <li>One-to-one WebRTC voice &amp; video calls with STUN/TURN signaling</li>
+        <li>Encrypted media relay via Supabase Storage &amp; Argon2id authentication</li>
       </ul>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-      <img src="https://img.shields.io/badge/LiteRT-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="LiteRT" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
+      <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       <br/><br/>
-      <a href="https://github.com/Sabithulla-16/Leaf-Guard"><b>View repository &rarr;</b></a>
+      <a href="https://github.com/Sabithulla-16/Voxora"><b>View repository &rarr;</b></a>
     </td>
     <td width="50%" valign="top">
       <h3><strong>04. DevPulse</strong></h3>
@@ -231,20 +233,21 @@ const sabithulla = {
       <a href="https://github.com/Sabithulla-16/Convertly"><b>View repository &rarr;</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3><strong>08. VoxTap AI</strong></h3>
-      <sub><b>Accessibility &times; Encrypted Voice AI</b></sub><br/><br/>
-      Real-time AI call assistant for elderly and speech-impaired users with Whisper STT, instant reply suggestions, TTS output, caregiver share links, and agentic vault chat.
+      <h3><strong>08. Email Agent</strong></h3>
+      <sub><b>Autonomous AI &times; Gmail &amp; Calendar</b></sub><br/><br/>
+      Human-in-the-loop AI email and calendar assistant for Gmail and Telegram (<code>@valtryemailbot</code>) with executive daily digests, spoken audio briefings, and explicit approval before sending drafts.
       <ul>
-        <li>AES-256-GCM encrypted transcripts &amp; SHA-256 integrity checks</li>
-        <li>BYOK multi-LLM router across Groq, OpenAI, Gemini &amp; Claude</li>
-        <li>Time-limited, revocable caregiver share links</li>
+        <li>FastAPI + ARQ/Redis webhook queue with idempotent job tracking</li>
+        <li>Groq LLM fallback chain, Whisper voice-note revision &amp; edge-tts audio</li>
+        <li>AES-256-GCM TokenVault &amp; 27 RLS-protected Supabase Postgres tables</li>
       </ul>
-      <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/AES--256-F43F5E?style=flat-square" alt="AES-256" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq" />
+      <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
       <br/><br/>
-      <a href="https://github.com/Sabithulla-16/VoxTap-AI"><b>View repository &rarr;</b></a>
+      <a href="https://github.com/Sabithulla-16/Email-Agent"><b>View repository &rarr;</b></a>
     </td>
   </tr>
 </table>
@@ -260,16 +263,13 @@ const sabithulla = {
 | [**ANPR Smart Vehicle Verification**](https://github.com/Sabithulla-16/ANPR-SmartVehicleVerification) | Computer Vision | YOLOv8 plate detection, PaddleOCR, ByteTrack multi-vehicle tracking, RTO intelligence, and watchlist alerts | `YOLOv8` `PaddleOCR` `ByteTrack` |
 | [**Auric Ledger**](https://github.com/valtry-16/Auric-Ledger) | FinTech / AI | Full-stack precious &amp; industrial metal intelligence platform for India with live INR pricing, AI insights, and P/L simulator | `React` `Node.js` `Express` `Supabase` |
 | [**Offline-LLM**](https://github.com/Sabithulla-16/Offline-LLM) | Edge AI / Mobile | Open-source Android application enabling private offline AI conversations using local Large Language Models | `Android` `Local LLM` `Edge AI` |
-| [**CodeScribe AI**](https://github.com/Sabithulla-16/Codescribe-AI) | DevTools / AI | AST-based code documentation platform generating context-aware comments without modifying original source code | `Python` `AST` `LLM` |
+| [**Ratelio**](https://github.com/Sabithulla-16/Ratelio) | FinTech / Mobile | Local-first Flutter currency converter with interactive historical charts, PDF report exports, custom watchlist, and offline Drift SQLite caching | `Flutter` `Dart` `Drift SQLite` |
 
 <details>
 <summary><b>More Recent Open-Source Builds (Click to expand)</b></summary>
 <br/>
 
 - [**Email-OTP**](https://github.com/Sabithulla-16/Email-OTP) — Self-hosted, lightweight email OTP verification backend (`Node.js` `Express` `SQLite WAL` `Postfix` `OpenDKIM`)
-- [**Email-Agent**](https://github.com/Sabithulla-16/Email-Agent) — Autonomous AI Gmail &amp; Calendar assistant for Telegram (`FastAPI` `Groq` `Supabase`)
-- [**Voxora**](https://github.com/Sabithulla-16/Voxora) — Secure, private, real-time messaging application
-- [**Ratelio**](https://github.com/Sabithulla-16/Ratelio) — Local-first Flutter currency converter with interactive historical charts, PDF exports, and offline SQLite caching
 - [**TwistWord**](https://github.com/Sabithulla-16/Twistword) — Offline-first Flutter word-puzzle game with 100 levels, 15 twist rules, and a 53,929-word local WordNet dictionary
 
 </details>
@@ -317,9 +317,9 @@ const sabithulla = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sabithulla-16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=818CF8&text_color=E2E8F0&ring_color=06B6D4" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Sabithulla-16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=818CF8&text_color=E2E8F0&ring_color=06B6D4" alt="GitHub Stats" />
 &nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabithulla-16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0" alt="Top Languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sabithulla-16&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0" alt="Top Languages" />
 
 <br/><br/>
 
